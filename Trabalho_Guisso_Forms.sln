@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trabalho_Guisso_Forms", "Trabalho_Guisso_Forms\Trabalho_Guisso_Forms.csproj", "{D23D8E9A-1841-4291-880E-A615E7BBFC57}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D23D8E9A-1841-4291-880E-A615E7BBFC57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D23D8E9A-1841-4291-880E-A615E7BBFC57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D23D8E9A-1841-4291-880E-A615E7BBFC57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D23D8E9A-1841-4291-880E-A615E7BBFC57}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {80AECFB0-A41B-48DB-AF06-96E7F5A051BC}
+	EndGlobalSection
+EndGlobal
